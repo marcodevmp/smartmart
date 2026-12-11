@@ -1,0 +1,37 @@
+[project]
+name = "smartmart"
+version = "0.1.0"
+description = "Protótipo do SmartMart com Knowledge Graph e IA"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "fastapi>=0.165.2",
+    "httpx>=0.29.0",
+    "mlxtend>=0.25.0",
+    "networkx>=3.7",
+    "openai>=3.66.0",
+    "pandas>=3.1.2",
+    "pydantic-settings>=2.16.4",
+    "python-dotenv>=1.2.4",
+    "pyvis>=0.3.2",
+    "sentence-transformers>=6.3.0",
+    "streamlit>=1.68.0",
+    "uvicorn>=0.56.0",
+]
+
+[project.scripts]
+smartmart = "smartmart:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
